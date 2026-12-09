@@ -1,0 +1,743 @@
+{
+  "feature_count": 92,
+  "feature_order": [
+    "abdominal_cramps",
+    "abdominal_pain",
+    "belching",
+    "bloating",
+    "blurred_vision",
+    "bone_spurs",
+    "brittle_nails",
+    "burning_sensation",
+    "burning_stomach_pain",
+    "burning_urination",
+    "chest_discomfort",
+    "chest_pain",
+    "chest_tightness",
+    "chills",
+    "clay_colored_stool",
+    "cloudy_urine",
+    "coated_tongue",
+    "cold_hands_feet",
+    "cold_intolerance",
+    "constipation",
+    "cough",
+    "cough_with_phlegm",
+    "cracked_skin",
+    "dark_stool",
+    "dark_urine",
+    "dehydration",
+    "diarrhea",
+    "difficulty_sleeping",
+    "dizziness",
+    "dry_cough",
+    "dry_skin",
+    "excessive_thirst",
+    "extreme_fatigue",
+    "fatigue",
+    "frequent_urination",
+    "grating_sensation",
+    "hair_loss",
+    "headache",
+    "heartburn",
+    "high_blood_pressure",
+    "high_fever",
+    "increased_hunger",
+    "indigestion",
+    "itching",
+    "itchy_eyes",
+    "itchy_throat",
+    "jaundice",
+    "joint_pain",
+    "joint_stiffness",
+    "joint_swelling",
+    "loss_of_appetite",
+    "lower_back_pain",
+    "mild_fever",
+    "morning_headache",
+    "muscle_pain",
+    "muscle_weakness",
+    "nasal_congestion",
+    "nausea",
+    "neck_stiffness",
+    "nosebleed",
+    "pain_behind_eyes",
+    "pale_skin",
+    "pelvic_pain",
+    "prolonged_fever",
+    "puffy_face",
+    "rapid_breathing",
+    "red_scaly_patches",
+    "reduced_flexibility",
+    "runny_nose",
+    "sensitivity_to_light",
+    "sensitivity_to_sound",
+    "severe_headache",
+    "shivering",
+    "shortness_of_breath",
+    "sinus_pressure",
+    "skin_peeling",
+    "skin_rash",
+    "slow_healing_wounds",
+    "sneezing",
+    "sore_throat",
+    "strong_smelling_urine",
+    "sweating",
+    "throbbing_headache",
+    "tingling_hands_feet",
+    "unexplained_weight_loss",
+    "visual_aura",
+    "vomiting",
+    "watery_diarrhea",
+    "watery_eyes",
+    "weakness",
+    "weight_gain",
+    "wheezing"
+  ],
+  "symptoms": [
+    {
+      "index": 0,
+      "feature_name": "abdominal_cramps",
+      "raw_column": "abdominal_cramps",
+      "label": "Abdominal Cramps",
+      "category": "Digestive & Hepatic"
+    },
+    {
+      "index": 1,
+      "feature_name": "abdominal_pain",
+      "raw_column": "abdominal_pain",
+      "label": "Abdominal Pain",
+      "category": "Digestive & Hepatic"
+    },
+    {
+      "index": 2,
+      "feature_name": "belching",
+      "raw_column": "belching",
+      "label": "Belching",
+      "category": "Digestive & Hepatic"
+    },
+    {
+      "index": 3,
+      "feature_name": "bloating",
+      "raw_column": "bloating",
+      "label": "Bloating",
+      "category": "Digestive & Hepatic"
+    },
+    {
+      "index": 4,
+      "feature_name": "blurred_vision",
+      "raw_column": "blurred_vision",
+      "label": "Blurred Vision",
+      "category": "Neurological & Sensory"
+    },
+    {
+      "index": 5,
+      "feature_name": "bone_spurs",
+      "raw_column": "bone_spurs",
+      "label": "Bone Spurs",
+      "category": "Musculoskeletal & Joints"
+    },
+    {
+      "index": 6,
+      "feature_name": "brittle_nails",
+      "raw_column": "brittle_nails",
+      "label": "Brittle Nails",
+      "category": "Skin & Dermatological"
+    },
+    {
+      "index": 7,
+      "feature_name": "burning_sensation",
+      "raw_column": "burning_sensation",
+      "label": "Burning Sensation",
+      "category": "General & Systemic"
+    },
+    {
+      "index": 8,
+      "feature_name": "burning_stomach_pain",
+      "raw_column": "burning_stomach_pain",
+      "label": "Burning Stomach Pain",
+      "category": "Digestive & Hepatic"
+    },
+    {
+      "index": 9,
+      "feature_name": "burning_urination",
+      "raw_column": "burning_urination",
+      "label": "Burning Urination",
+      "category": "Urinary & Renal"
+    },
+    {
+      "index": 10,
+      "feature_name": "chest_discomfort",
+      "raw_column": "chest_discomfort",
+      "label": "Chest Discomfort",
+      "category": "Respiratory & Chest"
+    },
+    {
+      "index": 11,
+      "feature_name": "chest_pain",
+      "raw_column": "chest_pain",
+      "label": "Chest Pain",
+      "category": "Respiratory & Chest"
+    },
+    {
+      "index": 12,
+      "feature_name": "chest_tightness",
+      "raw_column": "chest_tightness",
+      "label": "Chest Tightness",
+      "category": "Respiratory & Chest"
+    },
+    {
+      "index": 13,
+      "feature_name": "chills",
+      "raw_column": "chills",
+      "label": "Chills",
+      "category": "General & Systemic"
+    },
+    {
+      "index": 14,
+      "feature_name": "clay_colored_stool",
+      "raw_column": "clay_colored_stool",
+      "label": "Clay Colored Stool",
+      "category": "Digestive & Hepatic"
+    },
+    {
+      "index": 15,
+      "feature_name": "cloudy_urine",
+      "raw_column": "cloudy_urine",
+      "label": "Cloudy Urine",
+      "category": "Urinary & Renal"
+    },
+    {
+      "index": 16,
+      "feature_name": "coated_tongue",
+      "raw_column": "coated_tongue",
+      "label": "Coated Tongue",
+      "category": "Digestive & Hepatic"
+    },
+    {
+      "index": 17,
+      "feature_name": "cold_hands_feet",
+      "raw_column": "cold_hands_feet",
+      "label": "Cold Hands Feet",
+      "category": "Cardiovascular & Circulatory"
+    },
+    {
+      "index": 18,
+      "feature_name": "cold_intolerance",
+      "raw_column": "cold_intolerance",
+      "label": "Cold Intolerance",
+      "category": "General & Systemic"
+    },
+    {
+      "index": 19,
+      "feature_name": "constipation",
+      "raw_column": "constipation",
+      "label": "Constipation",
+      "category": "Digestive & Hepatic"
+    },
+    {
+      "index": 20,
+      "feature_name": "cough",
+      "raw_column": "cough",
+      "label": "Cough",
+      "category": "Respiratory & Chest"
+    },
+    {
+      "index": 21,
+      "feature_name": "cough_with_phlegm",
+      "raw_column": "cough_with_phlegm",
+      "label": "Cough With Phlegm",
+      "category": "Respiratory & Chest"
+    },
+    {
+      "index": 22,
+      "feature_name": "cracked_skin",
+      "raw_column": "cracked_skin",
+      "label": "Cracked Skin",
+      "category": "Skin & Dermatological"
+    },
+    {
+      "index": 23,
+      "feature_name": "dark_stool",
+      "raw_column": "dark_stool",
+      "label": "Dark Stool",
+      "category": "Digestive & Hepatic"
+    },
+    {
+      "index": 24,
+      "feature_name": "dark_urine",
+      "raw_column": "dark_urine",
+      "label": "Dark Urine",
+      "category": "Urinary & Renal"
+    },
+    {
+      "index": 25,
+      "feature_name": "dehydration",
+      "raw_column": "dehydration",
+      "label": "Dehydration",
+      "category": "General & Systemic"
+    },
+    {
+      "index": 26,
+      "feature_name": "diarrhea",
+      "raw_column": "diarrhea",
+      "label": "Diarrhea",
+      "category": "Digestive & Hepatic"
+    },
+    {
+      "index": 27,
+      "feature_name": "difficulty_sleeping",
+      "raw_column": "difficulty_sleeping",
+      "label": "Difficulty Sleeping",
+      "category": "Neurological & Sensory"
+    },
+    {
+      "index": 28,
+      "feature_name": "dizziness",
+      "raw_column": "dizziness",
+      "label": "Dizziness",
+      "category": "Neurological & Sensory"
+    },
+    {
+      "index": 29,
+      "feature_name": "dry_cough",
+      "raw_column": "dry_cough",
+      "label": "Dry Cough",
+      "category": "Respiratory & Chest"
+    },
+    {
+      "index": 30,
+      "feature_name": "dry_skin",
+      "raw_column": "dry_skin",
+      "label": "Dry Skin",
+      "category": "Skin & Dermatological"
+    },
+    {
+      "index": 31,
+      "feature_name": "excessive_thirst",
+      "raw_column": "excessive_thirst",
+      "label": "Excessive Thirst",
+      "category": "General & Systemic"
+    },
+    {
+      "index": 32,
+      "feature_name": "extreme_fatigue",
+      "raw_column": "extreme_fatigue",
+      "label": "Extreme Fatigue",
+      "category": "General & Systemic"
+    },
+    {
+      "index": 33,
+      "feature_name": "fatigue",
+      "raw_column": "fatigue",
+      "label": "Fatigue",
+      "category": "General & Systemic"
+    },
+    {
+      "index": 34,
+      "feature_name": "frequent_urination",
+      "raw_column": "frequent_urination",
+      "label": "Frequent Urination",
+      "category": "Urinary & Renal"
+    },
+    {
+      "index": 35,
+      "feature_name": "grating_sensation",
+      "raw_column": "grating_sensation",
+      "label": "Grating Sensation",
+      "category": "Musculoskeletal & Joints"
+    },
+    {
+      "index": 36,
+      "feature_name": "hair_loss",
+      "raw_column": "hair_loss",
+      "label": "Hair Loss",
+      "category": "General & Systemic"
+    },
+    {
+      "index": 37,
+      "feature_name": "headache",
+      "raw_column": "headache",
+      "label": "Headache",
+      "category": "Neurological & Sensory"
+    },
+    {
+      "index": 38,
+      "feature_name": "heartburn",
+      "raw_column": "heartburn",
+      "label": "Heartburn",
+      "category": "Digestive & Hepatic"
+    },
+    {
+      "index": 39,
+      "feature_name": "high_blood_pressure",
+      "raw_column": "high_blood_pressure",
+      "label": "High Blood Pressure",
+      "category": "Cardiovascular & Circulatory"
+    },
+    {
+      "index": 40,
+      "feature_name": "high_fever",
+      "raw_column": "high_fever",
+      "label": "High Fever",
+      "category": "General & Systemic"
+    },
+    {
+      "index": 41,
+      "feature_name": "increased_hunger",
+      "raw_column": "increased_hunger",
+      "label": "Increased Hunger",
+      "category": "General & Systemic"
+    },
+    {
+      "index": 42,
+      "feature_name": "indigestion",
+      "raw_column": "indigestion",
+      "label": "Indigestion",
+      "category": "Digestive & Hepatic"
+    },
+    {
+      "index": 43,
+      "feature_name": "itching",
+      "raw_column": "itching",
+      "label": "Itching",
+      "category": "Skin & Dermatological"
+    },
+    {
+      "index": 44,
+      "feature_name": "itchy_eyes",
+      "raw_column": "itchy_eyes",
+      "label": "Itchy Eyes",
+      "category": "Skin & Dermatological"
+    },
+    {
+      "index": 45,
+      "feature_name": "itchy_throat",
+      "raw_column": "itchy_throat",
+      "label": "Itchy Throat",
+      "category": "Skin & Dermatological"
+    },
+    {
+      "index": 46,
+      "feature_name": "jaundice",
+      "raw_column": "jaundice",
+      "label": "Jaundice",
+      "category": "Digestive & Hepatic"
+    },
+    {
+      "index": 47,
+      "feature_name": "joint_pain",
+      "raw_column": "joint_pain",
+      "label": "Joint Pain",
+      "category": "Musculoskeletal & Joints"
+    },
+    {
+      "index": 48,
+      "feature_name": "joint_stiffness",
+      "raw_column": "joint_stiffness",
+      "label": "Joint Stiffness",
+      "category": "Musculoskeletal & Joints"
+    },
+    {
+      "index": 49,
+      "feature_name": "joint_swelling",
+      "raw_column": "joint_swelling",
+      "label": "Joint Swelling",
+      "category": "Musculoskeletal & Joints"
+    },
+    {
+      "index": 50,
+      "feature_name": "loss_of_appetite",
+      "raw_column": "loss_of_appetite",
+      "label": "Loss Of Appetite",
+      "category": "Digestive & Hepatic"
+    },
+    {
+      "index": 51,
+      "feature_name": "lower_back_pain",
+      "raw_column": "lower_back_pain",
+      "label": "Lower Back Pain",
+      "category": "Musculoskeletal & Joints"
+    },
+    {
+      "index": 52,
+      "feature_name": "mild_fever",
+      "raw_column": "mild_fever",
+      "label": "Mild Fever",
+      "category": "General & Systemic"
+    },
+    {
+      "index": 53,
+      "feature_name": "morning_headache",
+      "raw_column": "morning_headache",
+      "label": "Morning Headache",
+      "category": "Neurological & Sensory"
+    },
+    {
+      "index": 54,
+      "feature_name": "muscle_pain",
+      "raw_column": "muscle_pain",
+      "label": "Muscle Pain",
+      "category": "Musculoskeletal & Joints"
+    },
+    {
+      "index": 55,
+      "feature_name": "muscle_weakness",
+      "raw_column": "muscle_weakness",
+      "label": "Muscle Weakness",
+      "category": "Musculoskeletal & Joints"
+    },
+    {
+      "index": 56,
+      "feature_name": "nasal_congestion",
+      "raw_column": "nasal_congestion",
+      "label": "Nasal Congestion",
+      "category": "Respiratory & Chest"
+    },
+    {
+      "index": 57,
+      "feature_name": "nausea",
+      "raw_column": "nausea",
+      "label": "Nausea",
+      "category": "Digestive & Hepatic"
+    },
+    {
+      "index": 58,
+      "feature_name": "neck_stiffness",
+      "raw_column": "neck_stiffness",
+      "label": "Neck Stiffness",
+      "category": "Neurological & Sensory"
+    },
+    {
+      "index": 59,
+      "feature_name": "nosebleed",
+      "raw_column": "nosebleed",
+      "label": "Nosebleed",
+      "category": "Respiratory & Chest"
+    },
+    {
+      "index": 60,
+      "feature_name": "pain_behind_eyes",
+      "raw_column": "pain_behind_eyes",
+      "label": "Pain Behind Eyes",
+      "category": "Eyes & ENT"
+    },
+    {
+      "index": 61,
+      "feature_name": "pale_skin",
+      "raw_column": "pale_skin",
+      "label": "Pale Skin",
+      "category": "Skin & Dermatological"
+    },
+    {
+      "index": 62,
+      "feature_name": "pelvic_pain",
+      "raw_column": "pelvic_pain",
+      "label": "Pelvic Pain",
+      "category": "Urinary & Renal"
+    },
+    {
+      "index": 63,
+      "feature_name": "prolonged_fever",
+      "raw_column": "prolonged_fever",
+      "label": "Prolonged Fever",
+      "category": "General & Systemic"
+    },
+    {
+      "index": 64,
+      "feature_name": "puffy_face",
+      "raw_column": "puffy_face",
+      "label": "Puffy Face",
+      "category": "General & Systemic"
+    },
+    {
+      "index": 65,
+      "feature_name": "rapid_breathing",
+      "raw_column": "rapid_breathing",
+      "label": "Rapid Breathing",
+      "category": "Respiratory & Chest"
+    },
+    {
+      "index": 66,
+      "feature_name": "red_scaly_patches",
+      "raw_column": "red_scaly_patches",
+      "label": "Red Scaly Patches",
+      "category": "Skin & Dermatological"
+    },
+    {
+      "index": 67,
+      "feature_name": "reduced_flexibility",
+      "raw_column": "reduced_flexibility",
+      "label": "Reduced Flexibility",
+      "category": "Musculoskeletal & Joints"
+    },
+    {
+      "index": 68,
+      "feature_name": "runny_nose",
+      "raw_column": "runny_nose",
+      "label": "Runny Nose",
+      "category": "Respiratory & Chest"
+    },
+    {
+      "index": 69,
+      "feature_name": "sensitivity_to_light",
+      "raw_column": "sensitivity_to_light",
+      "label": "Sensitivity To Light",
+      "category": "Neurological & Sensory"
+    },
+    {
+      "index": 70,
+      "feature_name": "sensitivity_to_sound",
+      "raw_column": "sensitivity_to_sound",
+      "label": "Sensitivity To Sound",
+      "category": "Neurological & Sensory"
+    },
+    {
+      "index": 71,
+      "feature_name": "severe_headache",
+      "raw_column": "severe_headache",
+      "label": "Severe Headache",
+      "category": "Neurological & Sensory"
+    },
+    {
+      "index": 72,
+      "feature_name": "shivering",
+      "raw_column": "shivering",
+      "label": "Shivering",
+      "category": "General & Systemic"
+    },
+    {
+      "index": 73,
+      "feature_name": "shortness_of_breath",
+      "raw_column": "shortness_of_breath",
+      "label": "Shortness Of Breath",
+      "category": "Respiratory & Chest"
+    },
+    {
+      "index": 74,
+      "feature_name": "sinus_pressure",
+      "raw_column": "sinus_pressure",
+      "label": "Sinus Pressure",
+      "category": "Respiratory & Chest"
+    },
+    {
+      "index": 75,
+      "feature_name": "skin_peeling",
+      "raw_column": "skin_peeling",
+      "label": "Skin Peeling",
+      "category": "Skin & Dermatological"
+    },
+    {
+      "index": 76,
+      "feature_name": "skin_rash",
+      "raw_column": "skin_rash",
+      "label": "Skin Rash",
+      "category": "Skin & Dermatological"
+    },
+    {
+      "index": 77,
+      "feature_name": "slow_healing_wounds",
+      "raw_column": "slow_healing_wounds",
+      "label": "Slow Healing Wounds",
+      "category": "General & Systemic"
+    },
+    {
+      "index": 78,
+      "feature_name": "sneezing",
+      "raw_column": "sneezing",
+      "label": "Sneezing",
+      "category": "Respiratory & Chest"
+    },
+    {
+      "index": 79,
+      "feature_name": "sore_throat",
+      "raw_column": "sore_throat",
+      "label": "Sore Throat",
+      "category": "Respiratory & Chest"
+    },
+    {
+      "index": 80,
+      "feature_name": "strong_smelling_urine",
+      "raw_column": "strong_smelling_urine",
+      "label": "Strong Smelling Urine",
+      "category": "Urinary & Renal"
+    },
+    {
+      "index": 81,
+      "feature_name": "sweating",
+      "raw_column": "sweating",
+      "label": "Sweating",
+      "category": "General & Systemic"
+    },
+    {
+      "index": 82,
+      "feature_name": "throbbing_headache",
+      "raw_column": "throbbing_headache",
+      "label": "Throbbing Headache",
+      "category": "Neurological & Sensory"
+    },
+    {
+      "index": 83,
+      "feature_name": "tingling_hands_feet",
+      "raw_column": "tingling_hands_feet",
+      "label": "Tingling Hands Feet",
+      "category": "Neurological & Sensory"
+    },
+    {
+      "index": 84,
+      "feature_name": "unexplained_weight_loss",
+      "raw_column": "unexplained_weight_loss",
+      "label": "Unexplained Weight Loss",
+      "category": "General & Systemic"
+    },
+    {
+      "index": 85,
+      "feature_name": "visual_aura",
+      "raw_column": "visual_aura",
+      "label": "Visual Aura",
+      "category": "Neurological & Sensory"
+    },
+    {
+      "index": 86,
+      "feature_name": "vomiting",
+      "raw_column": "vomiting",
+      "label": "Vomiting",
+      "category": "Digestive & Hepatic"
+    },
+    {
+      "index": 87,
+      "feature_name": "watery_diarrhea",
+      "raw_column": "watery_diarrhea",
+      "label": "Watery Diarrhea",
+      "category": "Digestive & Hepatic"
+    },
+    {
+      "index": 88,
+      "feature_name": "watery_eyes",
+      "raw_column": "watery_eyes",
+      "label": "Watery Eyes",
+      "category": "Eyes & ENT"
+    },
+    {
+      "index": 89,
+      "feature_name": "weakness",
+      "raw_column": "weakness",
+      "label": "Weakness",
+      "category": "General & Systemic"
+    },
+    {
+      "index": 90,
+      "feature_name": "weight_gain",
+      "raw_column": "weight_gain",
+      "label": "Weight Gain",
+      "category": "General & Systemic"
+    },
+    {
+      "index": 91,
+      "feature_name": "wheezing",
+      "raw_column": "wheezing",
+      "label": "Wheezing",
+      "category": "Respiratory & Chest"
+    }
+  ]
+}
